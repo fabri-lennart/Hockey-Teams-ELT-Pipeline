@@ -1,0 +1,7 @@
+# .gitignore
+credentials.json
+*.json
+.venv/
+__pycache__/
+*.pyc
+.python-version
